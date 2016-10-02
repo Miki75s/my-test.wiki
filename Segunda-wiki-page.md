@@ -1,3 +1,8 @@
 Second page
 
-[[second-page|second-page]]
+*Span emphasis*
+`span code`
+
+<Block>
+
+[[Enlace a al primera páginma|Primer-Wiki-Page]]
