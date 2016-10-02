@@ -5,4 +5,4 @@ Second page
 
 <Block>
 
-[[Enlace a al primera páginma|Primer-Wiki-Page]]
+[[Enlace a al primera página|Primer-Wiki-Page]]
